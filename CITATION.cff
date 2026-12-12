@@ -9,7 +9,7 @@ authors:
     given-names: "Louis-Guillaume"
     alias: "lgcarrier"
 license: CC-BY-4.0
-repository-code: "https://github.com/lgcarrier/proto-elamite-open-dataset"   # placeholder: not published yet; change when the repository exists
+repository-code: "https://github.com/lgcarrier/proto-elamite-open-dataset"
 abstract: >-
   Structural annotations of the CDLI Proto-Elamite corpus (about 1,700 tablets): numeral-system labels with their
   method, 300 arithmetic total checks, 19 value restorations, herd-account row tests, sign roles with confidence levels
