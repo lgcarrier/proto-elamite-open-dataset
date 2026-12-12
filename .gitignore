@@ -1,0 +1,7 @@
+work/
+data_full/
+__pycache__/
+*.pyc
+raw/
+*.atf
+cdli_cat.csv

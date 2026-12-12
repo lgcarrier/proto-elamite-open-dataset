@@ -1,0 +1,71 @@
+query_id	finding_ids	description	regex	source_id	n_matching_lines	first_matches
+Q01	F-009,F-016	plain M106 booked per animal / headcount	head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)	SRC-BORN2019	0	
+Q01	F-009,F-016	plain M106 booked per animal / headcount	head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)	SRC-KELLEY2022	0	
+Q01	F-009,F-016	plain M106 booked per animal / headcount	head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)	SRC-BORN2023-THESIS	0	
+Q01	F-009,F-016	plain M106 booked per animal / headcount	head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)	SRC-BORN2023-CAWL	0	
+Q01	F-009,F-016	plain M106 booked per animal / headcount	head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)	SRC-VANDERAUWERA2026	7	norm of one N30C unit per goat (7 of 9 herds), alongside four fixed dues. (4) Tablets bearing the same seal share || each group in a list) gives an equation "Σ headcount × ration = grain". The system is solved by non- || constant order per herd: M362 followed by the herder's name and the number of goats, then M269 (one
+Q02	F-016,F-017	M106 mentioned (to read every context)	M106	SRC-BORN2019	0	
+Q02	F-016,F-017	M106 mentioned (to read every context)	M106	SRC-KELLEY2022	2	M57a3 ✓ M106 ✓ || M57b ✓ M106+M288 ✓
+Q02	F-016,F-017	M106 mentioned (to read every context)	M106	SRC-BORN2023-THESIS	15	4.3.1), and the bigram M106 M009 || . At least one variant of M106 is taken to represent || dry cheese or another animal product (M106∼a
+Q02	F-016,F-017	M106 mentioned (to read every context)	M106	SRC-BORN2023-CAWL	0	
+Q02	F-016,F-017	M106 mentioned (to read every context)	M106	SRC-VANDERAUWERA2026	4	The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 || jar), M106 (cheese), then four products M009, M206, M102, M309. Two facts stand out. || standardised management of herds studied by Dahl (2005). The same fixed sequence (M269/M106 →
+Q03	F-017,F-018	separate reverse totals for M106 / M106~a	M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106	SRC-BORN2019	0	
+Q03	F-017,F-018	separate reverse totals for M106 / M106~a	M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106	SRC-KELLEY2022	0	
+Q03	F-017,F-018	separate reverse totals for M106 / M106~a	M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106	SRC-BORN2023-THESIS	0	
+Q03	F-017,F-018	separate reverse totals for M106 / M106~a	M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106	SRC-BORN2023-CAWL	0	
+Q03	F-017,F-018	separate reverse totals for M106 / M106~a	M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106	SRC-VANDERAUWERA2026	0	
+Q04	F-020,F-021,F-023	young animals counted in the headcount	(kid|young|lamb).{0,60}(count|headcount|included)	SRC-BORN2019	0	
+Q04	F-020,F-021,F-023	young animals counted in the headcount	(kid|young|lamb).{0,60}(count|headcount|included)	SRC-KELLEY2022	0	
+Q04	F-020,F-021,F-023	young animals counted in the headcount	(kid|young|lamb).{0,60}(count|headcount|included)	SRC-BORN2023-THESIS	0	
+Q04	F-020,F-021,F-023	young animals counted in the headcount	(kid|young|lamb).{0,60}(count|headcount|included)	SRC-BORN2023-CAWL	0	
+Q04	F-020,F-021,F-023	young animals counted in the headcount	(kid|young|lamb).{0,60}(count|headcount|included)	SRC-VANDERAUWERA2026	0	
+Q05	F-028	M340 and M387 as alternatives in one slot	M340.{0,120}M387|M387.{0,120}M340	SRC-BORN2019	0	
+Q05	F-028	M340 and M387 as alternatives in one slot	M340.{0,120}M387|M387.{0,120}M340	SRC-KELLEY2022	0	
+Q05	F-028	M340 and M387 as alternatives in one slot	M340.{0,120}M387|M387.{0,120}M340	SRC-BORN2023-THESIS	0	
+Q05	F-028	M340 and M387 as alternatives in one slot	M340.{0,120}M387|M387.{0,120}M340	SRC-BORN2023-CAWL	0	
+Q05	F-028	M340 and M387 as alternatives in one slot	M340.{0,120}M387|M387.{0,120}M340	SRC-VANDERAUWERA2026	0	
+Q06	F-026	dairy records sealed or not; seal PES0924	PES0924|never occur on a sealed|dairy records	SRC-BORN2019	0	
+Q06	F-026	dairy records sealed or not; seal PES0924	PES0924|never occur on a sealed|dairy records	SRC-KELLEY2022	0	
+Q06	F-026	dairy records sealed or not; seal PES0924	PES0924|never occur on a sealed|dairy records	SRC-BORN2023-THESIS	0	
+Q06	F-026	dairy records sealed or not; seal PES0924	PES0924|never occur on a sealed|dairy records	SRC-BORN2023-CAWL	0	
+Q06	F-026	dairy records sealed or not; seal PES0924	PES0924|never occur on a sealed|dairy records	SRC-VANDERAUWERA2026	1	Conversely, dairy records (M106~a, M269~b) and the signs M263, M314, M373 never occur on a sealed
+Q07	F-006,F-007,F-012	prior art: totals / summary lines / subset-sum	subset.sum|summary line|sum of the entries|sum total	SRC-BORN2019	1	8 5 it sometimes appears in the summary line of ac-
+Q07	F-006,F-007,F-012	prior art: totals / summary lines / subset-sum	subset.sum|summary line|sum of the entries|sum total	SRC-KELLEY2022	1	summary lines, and other clues.
+Q07	F-006,F-007,F-012	prior art: totals / summary lines / subset-sum	subset.sum|summary line|sum of the entries|sum total	SRC-BORN2023-THESIS	21	Subset-Sum Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . || A mathematician rather than an Assyriologist, Friberg demonstrates that some protocuneiform accounts include a summary line counting the total number of items recorded || sign strings; it sometimes appears in the summary line of accounts followed by numerical
+Q07	F-006,F-007,F-012	prior art: totals / summary lines / subset-sum	subset.sum|summary line|sum of the entries|sum total	SRC-BORN2023-CAWL	13	one based on the subset-sum problem and another || term use when the scribes would still recall which 3.2 Subset-Sum Analysis || fact that some PE documents end in a summary line,
+Q07	F-006,F-007,F-012	prior art: totals / summary lines / subset-sum	subset.sum|summary line|sum of the entries|sum total	SRC-VANDERAUWERA2026	0	
+Q08	F-022	billy goats at a different cheese rate	billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy	SRC-BORN2019	0	
+Q08	F-022	billy goats at a different cheese rate	billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy	SRC-KELLEY2022	0	
+Q08	F-022	billy goats at a different cheese rate	billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy	SRC-BORN2023-THESIS	0	
+Q08	F-022	billy goats at a different cheese rate	billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy	SRC-BORN2023-CAWL	0	
+Q08	F-022	billy goats at a different cheese rate	billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy	SRC-VANDERAUWERA2026	0	
+Q09	F-025	census versus production accounts	census|production account|herd account	SRC-BORN2019	0	
+Q09	F-025	census versus production accounts	census|production account|herd account	SRC-KELLEY2022	0	
+Q09	F-025	census versus production accounts	census|production account|herd account	SRC-BORN2023-THESIS	0	
+Q09	F-025	census versus production accounts	census|production account|herd account	SRC-BORN2023-CAWL	0	
+Q09	F-025	census versus production accounts	census|production account|herd account	SRC-VANDERAUWERA2026	0	
+Q10	F-015,F-024	fixed per-head rate 1 N30C on other products	1 ?N30C|N30C.{0,40}(per|each)	SRC-BORN2019	0	
+Q10	F-015,F-024	fixed per-head rate 1 N30C on other products	1 ?N30C|N30C.{0,40}(per|each)	SRC-KELLEY2022	0	
+Q10	F-015,F-024	fixed per-head rate 1 N30C on other products	1 ?N30C|N30C.{0,40}(per|each)	SRC-BORN2023-THESIS	0	
+Q10	F-015,F-024	fixed per-head rate 1 N30C on other products	1 ?N30C|N30C.{0,40}(per|each)	SRC-BORN2023-CAWL	0	
+Q10	F-015,F-024	fixed per-head rate 1 N30C on other products	1 ?N30C|N30C.{0,40}(per|each)	SRC-VANDERAUWERA2026	3	norm of one N30C unit per goat (7 of 9 herds), alongside four fixed dues. (4) Tablets bearing the same seal share || A production norm: cheese amounts to exactly 1 N30C (1/3 of N24) per goat in 7 herds out of 9 (5 || our knowledge, the 4-ration category (M056~f), the norm of one N30C of cheese per goat and the
+Q11	F-002,F-003	value of N23 (60 or 100)	N23	SRC-BORN2019	0	
+Q11	F-002,F-003	value of N23 (60 or 100)	N23	SRC-KELLEY2022	0	
+Q11	F-002,F-003	value of N23 (60 or 100)	N23	SRC-BORN2023-THESIS	10	For example, in P008844, the sum of the D values on the obverse equals 9(N23) 3(N14) || 3(N01), or 573; the scribe has actually written 9(N23) 7(N14) 3(N01), which violates the || usual principle that 6 N14s carry over to one N23. This suggests that the scribe may have
+Q11	F-002,F-003	value of N23 (60 or 100)	N23	SRC-BORN2023-CAWL	9	the obverse equals 9(N23) 3(N14) 3(N01), or || 573; the scribe has actually written 9(N23) 7(N14) || N14s carry over to one N23. This suggests that the
+Q11	F-002,F-003	value of N23 (60 or 100)	N23	SRC-VANDERAUWERA2026	2	N23 (87 lines, livestock and people) stands above N14, with at most 9 repetitions: very probably the || Large headcounts 229 M054, M367, N23 decimal system
+Q12	F-011,F-013	restoring damaged numerals from totals	restor.{0,120}(sum|total)|(sum|total).{0,120}restor	SRC-BORN2019	0	
+Q12	F-011,F-013	restoring damaged numerals from totals	restor.{0,120}(sum|total)|(sum|total).{0,120}restor	SRC-KELLEY2022	0	
+Q12	F-011,F-013	restoring damaged numerals from totals	restor.{0,120}(sum|total)|(sum|total).{0,120}restor	SRC-BORN2023-THESIS	1	The original restoration (2(N23)) presumably arose from the observation that the lacuna is
+Q12	F-011,F-013	restoring damaged numerals from totals	restor.{0,120}(sum|total)|(sum|total).{0,120}restor	SRC-BORN2023-CAWL	1	The original restoration (2(N23)) presumably
+Q12	F-011,F-013	restoring damaged numerals from totals	restor.{0,120}(sum|total)|(sum|total).{0,120}restor	SRC-VANDERAUWERA2026	0	
+Q13	F-014	M106 variants and counting system	M106.{0,80}(capacity|system|sexagesimal|decimal)	SRC-BORN2019	0	
+Q13	F-014	M106 variants and counting system	M106.{0,80}(capacity|system|sexagesimal|decimal)	SRC-KELLEY2022	0	
+Q13	F-014	M106 variants and counting system	M106.{0,80}(capacity|system|sexagesimal|decimal)	SRC-BORN2023-THESIS	0	
+Q13	F-014	M106 variants and counting system	M106.{0,80}(capacity|system|sexagesimal|decimal)	SRC-BORN2023-CAWL	0	
+Q13	F-014	M106 variants and counting system	M106.{0,80}(capacity|system|sexagesimal|decimal)	SRC-VANDERAUWERA2026	0	
+Q14	F-010	signs M391 M075 M268 M207 M292 M246 M243 as counted categories	M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee	SRC-BORN2019	1	a simple tally of equids that never uses M388, and most representative sign (M391, possibly mean-
+Q14	F-010	signs M391 M075 M268 M207 M292 M246 M243 as counted categories	M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee	SRC-KELLEY2022	8	the proposed sound values yield the string m-t from PE M246 M374c. This || M371 ✓ ✓ M391 ✓ || nu M391 19 la M4 3
+Q14	F-010	signs M391 M075 M268 M207 M292 M246 M243 as counted categories	M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee	SRC-BORN2023-THESIS	8	third most representative sign (M391 || , and M075∼o || M243∼EE
+Q14	F-010	signs M391 M075 M268 M207 M292 M246 M243 as counted categories	M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee	SRC-BORN2023-CAWL	0	
+Q14	F-010	signs M391 M075 M268 M207 M292 M246 M243 as counted categories	M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee	SRC-VANDERAUWERA2026	0	

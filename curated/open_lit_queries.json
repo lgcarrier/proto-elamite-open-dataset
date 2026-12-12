@@ -1,0 +1,124 @@
+[
+ {
+  "query_id": "Q01",
+  "finding_ids": [
+   "F-009",
+   "F-016"
+  ],
+  "description": "plain M106 booked per animal / headcount",
+  "regex": "head.?count|number of (animals|goats|heads)|per (animal|goat|head)|one per (animal|goat)"
+ },
+ {
+  "query_id": "Q02",
+  "finding_ids": [
+   "F-016",
+   "F-017"
+  ],
+  "description": "M106 mentioned (to read every context)",
+  "regex": "M106"
+ },
+ {
+  "query_id": "Q03",
+  "finding_ids": [
+   "F-017",
+   "F-018"
+  ],
+  "description": "separate reverse totals for M106 / M106~a",
+  "regex": "M106.{0,80}(total|reverse|summary)|(total|reverse|summary).{0,80}M106"
+ },
+ {
+  "query_id": "Q04",
+  "finding_ids": [
+   "F-020",
+   "F-021",
+   "F-023"
+  ],
+  "description": "young animals counted in the headcount",
+  "regex": "(kid|young|lamb).{0,60}(count|headcount|included)"
+ },
+ {
+  "query_id": "Q05",
+  "finding_ids": [
+   "F-028"
+  ],
+  "description": "M340 and M387 as alternatives in one slot",
+  "regex": "M340.{0,120}M387|M387.{0,120}M340"
+ },
+ {
+  "query_id": "Q06",
+  "finding_ids": [
+   "F-026"
+  ],
+  "description": "dairy records sealed or not; seal PES0924",
+  "regex": "PES0924|never occur on a sealed|dairy records"
+ },
+ {
+  "query_id": "Q07",
+  "finding_ids": [
+   "F-006",
+   "F-007",
+   "F-012"
+  ],
+  "description": "prior art: totals / summary lines / subset-sum",
+  "regex": "subset.sum|summary line|sum of the entries|sum total"
+ },
+ {
+  "query_id": "Q08",
+  "finding_ids": [
+   "F-022"
+  ],
+  "description": "billy goats at a different cheese rate",
+  "regex": "billy.{0,80}(half|1/2|1/60)|(half|1/60).{0,60}billy"
+ },
+ {
+  "query_id": "Q09",
+  "finding_ids": [
+   "F-025"
+  ],
+  "description": "census versus production accounts",
+  "regex": "census|production account|herd account"
+ },
+ {
+  "query_id": "Q10",
+  "finding_ids": [
+   "F-015",
+   "F-024"
+  ],
+  "description": "fixed per-head rate 1 N30C on other products",
+  "regex": "1 ?N30C|N30C.{0,40}(per|each)"
+ },
+ {
+  "query_id": "Q11",
+  "finding_ids": [
+   "F-002",
+   "F-003"
+  ],
+  "description": "value of N23 (60 or 100)",
+  "regex": "N23"
+ },
+ {
+  "query_id": "Q12",
+  "finding_ids": [
+   "F-011",
+   "F-013"
+  ],
+  "description": "restoring damaged numerals from totals",
+  "regex": "restor.{0,120}(sum|total)|(sum|total).{0,120}restor"
+ },
+ {
+  "query_id": "Q13",
+  "finding_ids": [
+   "F-014"
+  ],
+  "description": "M106 variants and counting system",
+  "regex": "M106.{0,80}(capacity|system|sexagesimal|decimal)"
+ },
+ {
+  "query_id": "Q14",
+  "finding_ids": [
+   "F-010"
+  ],
+  "description": "signs M391 M075 M268 M207 M292 M246 M243 as counted categories",
+  "regex": "M391|M075.o|M268.b|M207.d|M292.f|M246.m|M243.ee"
+ }
+]

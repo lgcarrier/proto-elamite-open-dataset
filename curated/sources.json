@@ -1,0 +1,90 @@
+[
+ {
+  "source_id": "SRC-CDLI-DUMP",
+  "short": "CDLI bulk data dump",
+  "citation": "Cuneiform Digital Library Initiative (CDLI). Catalogue and transliteration bulk dump, GitHub repository cdli-gh/data (commit d66b12b, 2023-10-11).",
+  "url": "https://github.com/cdli-gh/data",
+  "doi": null,
+  "license_or_terms": "No licence file in the repository (LICENSE returns 404; GitHub API licence = null). Governed by CDLI Terms of Use (SRC-CDLI-TERMS).",
+  "access": "open download (Git LFS)",
+  "peer_review": false,
+  "role": "primary data (transliterations, catalogue)"
+ },
+ {
+  "source_id": "SRC-CDLI-TERMS",
+  "short": "CDLI Terms of Use",
+  "citation": "CDLI contributors. 2026. 'Terms of Use'. Cuneiform Digital Library Initiative. Accessed 2026-12-12.",
+  "url": "https://cdli.earth/terms-of-use",
+  "doi": null,
+  "license_or_terms": "Transliterations and translations: 'may be freely copied, aggregated and re-used according to common and fair academic practice; we request, in the case of re-use of considerable textual data, that mention be made of the source ... with reference to CDLI and its web address https://cdli.earth'. Images: non-commercial use only; commercial use or publication prohibited without written permission.",
+  "access": "open web page",
+  "peer_review": false,
+  "role": "licence statement"
+ },
+ {
+  "source_id": "SRC-BORN2019",
+  "short": "Born et al. 2019",
+  "citation": "Born, L., Kelley, K., Kambhatla, N., Chen, C., Sarkar, A. (2019). Sign Clustering and Topic Extraction in Proto-Elamite. Proc. 3rd Joint SIGHUM Workshop (LaTeCH-CLfL), pp. 122-132. ACL.",
+  "url": "https://aclanthology.org/W19-2516/",
+  "doi": "10.18653/v1/W19-2516",
+  "license_or_terms": "ACL Anthology open access (CC BY 4.0)",
+  "access": "open",
+  "peer_review": true,
+  "role": "sign inventory, glosses, n-gram baseline"
+ },
+ {
+  "source_id": "SRC-KELLEY2022",
+  "short": "Kelley et al. 2022",
+  "citation": "Kelley, K., Born, L., Monroe, M. W., Sarkar, A. (2022). On newly proposed Proto-Elamite sign values. Iranica Antiqua 57, 1-25.",
+  "url": "https://anoopsarkar.github.io/papers/pdf/IA57001.pdf",
+  "doi": "10.2143/IA.57.0.3291506",
+  "license_or_terms": "Author-hosted PDF; publisher licence not verified (Peeters). Cited, not redistributed.",
+  "access": "free author-hosted copy",
+  "peer_review": true,
+  "role": "Linear Elamite sign values tested on PE corpus; context"
+ },
+ {
+  "source_id": "SRC-BORN2023-THESIS",
+  "short": "Born 2023 thesis",
+  "citation": "Born, L. O. (2023). Applications of Natural Language Processing to Archaeological Decipherment: A Survey of Proto-Elamite. PhD thesis, Simon Fraser University.",
+  "url": "https://summit.sfu.ca/item/37801",
+  "doi": null,
+  "license_or_terms": "'may be printed or downloaded for non-commercial research and scholarly purposes' (SFU Summit). Cited, not redistributed.",
+  "access": "open (SFU Summit)",
+  "peer_review": true,
+  "role": "corpus survey, numeral disambiguation (ch. 8, App. C), glosses"
+ },
+ {
+  "source_id": "SRC-BORN2023-CAWL",
+  "short": "Born et al. 2023 (CAWL)",
+  "citation": "Born, L., Monroe, M. W., Kelley, K., Sarkar, A. (2023). Disambiguating Numeral Sequences to Decipher Ancient Accounting Corpora. Proc. CAWL 2023, pp. 71-81. ACL.",
+  "url": "https://aclanthology.org/2023.cawl-1.9/",
+  "doi": "10.18653/v1/2023.cawl-1.9",
+  "license_or_terms": "ACL Anthology open access (CC BY 4.0)",
+  "access": "open",
+  "peer_review": true,
+  "role": "prior art for the totals-as-checksum (subset-sum) method and numeral disambiguation"
+ },
+ {
+  "source_id": "SRC-VANDERAUWERA2026",
+  "short": "Vanderauwera 2026 (preprint)",
+  "citation": "Vanderauwera, F. (2026). Reading Proto-Elamite Accounting by Computation: Grain Metrology, Rations, Herds and Seals, with an Independent Test of the Linear Elamite Decipherment against the Persepolis Corpus. Preprint v1, 17 Nov 2026. AI-assisted analysis; not peer reviewed.",
+  "url": "https://zenodo.org/records/24322538",
+  "doi": "10.5281/zenodo.24322538",
+  "license_or_terms": "CC BY 4.0 (Zenodo)",
+  "access": "open",
+  "peer_review": false,
+  "role": "metrology, rations, herds, seals; glosses (CDLI anchors)"
+ },
+ {
+  "source_id": "SRC-ACCVIZ",
+  "short": "cdli-accounting-viz (Born)",
+  "citation": "Born, L. cdli-accounting-viz, convert/convert_susa.py (numeral value tables for systems S, D, B, C). GitHub MrLogarithm/cdli-accounting-viz, commit 17d1f0d.",
+  "url": "https://github.com/mrlogarithm/cdli-accounting-viz",
+  "doi": null,
+  "license_or_terms": "MIT (Copyright 2020 Logan Born). Fetched at build time, not redistributed here.",
+  "access": "open",
+  "peer_review": false,
+  "role": "code and value table"
+ }
+]

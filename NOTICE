@@ -1,0 +1,10 @@
+Third-party material and attribution
+
+1. CDLI (Cuneiform Digital Library Initiative). Catalogue and transliteration data underlying this work come from the
+   CDLI bulk dump (https://github.com/cdli-gh/data, commit d66b12b, 2023-10-11) and https://cdli.earth.
+   Please cite CDLI when re-using any of that text. See LICENSE-NOTES.md. Not redistributed here.
+2. cdli-accounting-viz by Logan Born (https://github.com/mrlogarithm/cdli-accounting-viz, MIT licence, pinned commit
+   17d1f0d0be987104ef635e07627fa94f34dc9b7c). Its numeral value tables (convert_susa.py) are loaded at build time by
+   scripts/reproduce.sh (git clone). They are not copied into this repository.
+3. Published open sources are cited in README.md and data/sources.jsonl; none is redistributed.
+   Short quotations are given only as locators for verification.

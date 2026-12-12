@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-learn
+# optional
+matplotlib      # not needed for the dataset
+# system tools: git, python3 >= 3.10, poppler-utils (pdftotext) for scripts/open_lit_check.py only

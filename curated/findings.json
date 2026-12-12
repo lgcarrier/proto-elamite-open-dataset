@@ -1,0 +1,1009 @@
+[
+ {
+  "finding_id": "F-001",
+  "title": "Corpus size and sign inventory",
+  "category": "corpus",
+  "source_pass": 1,
+  "statement": "The CDLI Proto-Elamite subset has {n_tablets_catalogue} catalogue records, {n_tablets_with_atf} with an ATF block and {n_tablets_with_text} with text, {n_entries} entries. The sign inventory (variants counted separately) is close to the published figures (1,623 non-numeric signs, 745 hapax).",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2019",
+    "locator": "§3 Data: 'contains 49 numeric signs and 1623 non-numeric signs'",
+    "relation": "consistent-with"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Born 2019 used an earlier CDLI snapshot (1,399 texts after filtering); counts differ slightly."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-002",
+  "title": "Numeral-system labelling by maximum repetition",
+  "category": "numerals",
+  "source_pass": 2,
+  "statement": "Applying the rule 'a unit is written at most (next unit / unit - 1) times' to Born's value table for systems S, D, B and C leaves one valid system for {unique} of {n_numeral_entries_parsable} entries with parsable numerals; context (same tablet or same final sign) labels more; the rest stay ambiguous.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.1 'Metrology from maxima'",
+    "relation": "prior-art-for-method"
+   },
+   {
+    "source_id": "SRC-BORN2023-CAWL",
+    "locator": "§3.1 automated conversion, Table 1",
+    "relation": "prior-art-for-method"
+   }
+  ],
+  "open_literature_queries": [
+   "Q11"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Our own re-implementation, not the bootstrap classifier of Born et al. 2023.",
+   "Value table: SRC-ACCVIZ (D system N23 = 60). Vanderauwera 2026 §3.5 argues N23 is probably 100; see F-003."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-003",
+  "title": "Limitation: entries with six or more N14",
+  "category": "numerals",
+  "source_pass": 3,
+  "statement": "Under Born's table, six or more N14 in one notation is impossible in S, D and B, so {n14_ge6_unique_C} entries are labelled capacity (C) 'unique' and {n14_ge6_ambiguous} stay ambiguous. If N23 is 100 and N14 may repeat up to nine times (Vanderauwera 2026), some of those entries (e.g. large herd counts) are decimal. Treat C labels on such entries as unreliable.",
+  "confidence": "tentative",
+  "polarity": "limitation",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "'violates the usual principle that 6 N14s carry over to one N23' (P008844 discussion)",
+    "relation": "states-the-assumption-used"
+   },
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.5: 'N23 ... at most 9 repetitions: very probably the \"100\" of the decimal system'",
+    "relation": "alternative-view"
+   }
+  ],
+  "open_literature_queries": [
+   "Q11"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "corpus",
+    "flag": "n14_ge6"
+   }
+  ],
+  "signs": [],
+  "caveats": [
+   "Neither reading is proved; the dataset keeps both possibilities visible via the flag n14_ge6 and value_if_n14_is_10."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-004",
+  "title": "Correction of the pass-1 'C vs SDB' split",
+  "category": "numerals",
+  "source_pass": 2,
+  "statement": "Pass 1 labelled every notation without capacity fractions as 'SDB'. That was wrong: integer notations (N01, N14) are also valid capacity notations, so plain integers are often ambiguous, not decimal/sexagesimal.",
+  "confidence": "confirmed",
+  "polarity": "limitation",
+  "open_literature_status": "internal_correction_or_limitation",
+  "open_literature_refs": [],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Internal correction; pass-1 numbers that used the crude split (F-005) inherit the weakness."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-005",
+  "title": "The entry-final object sign carries information about the counting system",
+  "category": "numerals",
+  "source_pass": 1,
+  "statement": "Mutual information between the entry-final sign and the crude numeral class (C vs other vs none) is {mi_final:.3f} bits against {mi_final_perm:.3f} for shuffled labels; for the entry-initial sign it is {mi_init:.3f} against {mi_init_perm:.3f}.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "numeral-system classifier features and Appendix C (object signs predict systems)",
+    "relation": "consistent-with"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Uses the crude pass-1 labels (F-004). Not recomputed with the strict labels."
+  ],
+  "reproduced_by": "code/pass1/analysis2.py"
+ },
+ {
+  "finding_id": "F-006",
+  "title": "Category totals act as checksums",
+  "category": "totals",
+  "source_pass": 3,
+  "statement": "{cb_valid_pass} of {cb_valid} reverse category totals with intact members and a gap-free obverse equal the sum of the obverse entries ending in the same sign; when totals are shuffled between tablets only {cb_null_pct}% balance. Balancing is therefore far above chance and can be used as a crib for numeral systems, counted categories and damaged values.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-CAWL",
+    "locator": "§3.2 and §4.2 Subset-Sum Analysis (24 texts)",
+    "relation": "prior-art-for-method"
+   },
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "§8.3.1 and Appendix C",
+    "relation": "prior-art-for-method"
+   },
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§2: 'A tablet whose entries add up to its written total validates the reading of its numbers'",
+    "relation": "prior-art-for-method"
+   }
+  ],
+  "open_literature_queries": [
+   "Q07"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "counts_toward_validation": true
+   }
+  ],
+  "signs": [],
+  "caveats": [
+   "The method is published. Not found in the open sources checked: its application at the level of single-sign category totals across the corpus, with a shuffled-total null."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-007",
+  "title": "Grand totals",
+  "category": "totals",
+  "source_pass": 3,
+  "statement": "Of {ga_tested} tablets with one numeric reverse line and intact obverse, {ga_full} balance when every obverse category is summed and {ga_pass} have at least one balancing subset of categories ({ga_unique} with a unique subset). The chance rate of a balancing subset among many categories was not estimated; only the full-sum and unique-subset results should be read as evidence.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-CAWL",
+    "locator": "§4.2: 24 texts disambiguated from their summary lines",
+    "relation": "prior-art-for-method"
+   }
+  ],
+  "open_literature_queries": [
+   "Q07"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "checksums",
+    "kind": "grand_total",
+    "result_prefix": "pass"
+   }
+  ],
+  "signs": [],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-008",
+  "title": "Totals recover known counted categories",
+  "category": "signs",
+  "source_pass": 3,
+  "statement": "Counted/summed roles found by balancing totals agree with published glosses: M288 (grain), M346 (ewe), M367 (billy goat), M124 (person/worker), M297 and M297~b (bread), M376 (counted in halves).",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2019",
+    "locator": "§4.2 object signs",
+    "relation": "consistent-with"
+   },
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.3, §3.5",
+    "relation": "consistent-with"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M288"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M346"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M367"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M124"
+   }
+  ],
+  "signs": [
+   "M288",
+   "M346",
+   "M367",
+   "M124",
+   "M297",
+   "M297~b",
+   "M376"
+  ],
+  "caveats": [
+   "M346 and M288 also fail several category checks (see signs.jsonl our_evidence.checks_failed)."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-009",
+  "title": "Flat dues are outside the headcount",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "In the herd production accounts MDP 17 085 and 097 the four dues are flat per herd: {flat_dues}. They do not scale with herd size.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.3 'Fixed dues: M009 = 1 (32 times), M206 = 1 (21), M102 = 2 (24), M309 = 1 (23)'",
+    "relation": "states"
+   }
+  ],
+  "open_literature_queries": [
+   "Q01"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "herd_rows",
+    "tablet_id": "P008283"
+   },
+   {
+    "file": "herd_rows",
+    "tablet_id": "P008295"
+   }
+  ],
+  "signs": [
+   "M009",
+   "M206~g",
+   "M102~e",
+   "M309~a"
+  ],
+  "caveats": [
+   "Counts are for the two production accounts only, legible entries only."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-010",
+  "title": "Signs that balance as totalled categories, with or without open glosses",
+  "category": "signs",
+  "source_pass": 3,
+  "statement": "Seven signs with no gloss in the open sources checked (M268~b, M207~d, M292~f, M102~d, M246~m, M102~a, M243~ee) each balance as a totalled category on one gap-free tablet, so they behave as counted or measured items rather than headers or names. M391 ('possibly field', Born 2019) and M075~o (sprouting-plant pictograph, Born 2023 thesis) also balance once, which fits counted items. M032 balances once but is published as part of personal-name strings, so that balance may be coincidence and M032 gets no role.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2019",
+    "locator": "topic-model discussion: M391 \"possibly meaning field\"",
+    "relation": "consistent_with"
+   },
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "M075~o \"variations on a sprouting plant\"; M032 inside Kelley 2018 name string",
+    "relation": "consistent_with_and_partly_conflicts"
+   }
+  ],
+  "open_literature_queries": [
+   "Q14"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M032"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M391"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M075~o"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M268~b"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M207~d"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M292~f"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M102~d"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M246~m"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M102~a"
+   },
+   {
+    "file": "checksums",
+    "kind": "category_total",
+    "result": "pass",
+    "category_sign": "M243~ee"
+   }
+  ],
+  "signs": [
+   "M032",
+   "M391",
+   "M075~o",
+   "M268~b",
+   "M207~d",
+   "M292~f",
+   "M102~d",
+   "M246~m",
+   "M102~a",
+   "M243~ee"
+  ],
+  "caveats": [
+   "One tablet each; a single balance has a chance rate of about 3% (F-006). Role names are descriptive, not readings.",
+   "M032 is the one sign here whose balance conflicts with a published usage; treat it as coincidence until collated."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-011",
+  "title": "M376 total on MDP 06 393 reproduces the published check",
+  "category": "signs",
+  "source_pass": 3,
+  "statement": "MDP 06 393 (P008173): the reverse M376 total equals the sum of the obverse M376 entries when read sexagesimally; the entry with a partly legible count restores to 2.5, equal to its written value, so this is a consistency check.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "Appendix C.2 (P008173:13 equals the sum of the M376 obverse entries read sexagesimally)",
+    "relation": "states"
+   }
+  ],
+  "open_literature_queries": [
+   "Q12"
+  ],
+  "evidence_ids": [
+   "RS-C-P008173-2"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M376"
+  ],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-012",
+  "title": "Numeral-system gain from totals",
+  "category": "numerals",
+  "source_pass": 3,
+  "statement": "Balancing totals lock {lock_locked} entries (plus {lock_prop} by same-tablet propagation). Of {lock_amb} entries that the context rules left ambiguous, {lock_full} are fully resolved and {lock_cex} more lose the capacity reading (N14 = 10 locked): {lock_gain} in all, {lock_gain_pct}%.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-CAWL",
+    "locator": "§4.2: subset-sum disambiguates 24 texts fully or partially",
+    "relation": "prior-art-for-method"
+   }
+  ],
+  "open_literature_queries": [
+   "Q07"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "corpus",
+    "method": "checksum-locked"
+   }
+  ],
+  "signs": [],
+  "caveats": [
+   "Gain is small because few tablets have intact totals."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-013",
+  "title": "Totals contradict some context-based numeral labels",
+  "category": "numerals",
+  "source_pass": 3,
+  "statement": "{lock_contra} entries (e.g. MDP 26 219, 26 234, 26 314, 31 036) were labelled capacity by the same-tablet or corpus-majority rule, but their totals balance only in S, D or B. {lock_conf} other context labels are confirmed. Capacity labels from corpus majority on person lists should be treated with caution.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q12"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "corpus",
+    "checksum_status": "contradicts-context"
+   }
+  ],
+  "signs": [],
+  "caveats": [
+   "Small n; a total that balances in S/D/B could balance by chance in a second system too."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-014",
+  "title": "Variant-versus-system scan with strict labels",
+  "category": "numerals",
+  "source_pass": 2,
+  "statement": "With strict system labels no sign-variant pair survives multiple-testing correction (best: M243~j vs M243~ee, p = {vs_best_p}, q = {vs_best_q}). Notably M106 vs M106~a is not separated corpus-wide (q = 1), because plain M106 is capacity-counted in MDP 26 100.",
+  "confidence": "tentative",
+  "polarity": "negative",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q13"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [
+   "M106",
+   "M106~a"
+  ],
+  "caveats": [
+   "The M106 / M106~a split does hold inside the herd accounts (F-015, F-016)."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-015",
+  "title": "M106~a is booked at 1 N30C per animal",
+  "category": "herd",
+  "source_pass": 2,
+  "statement": "In MDP 17 085 and 097, M106~a (capacity notation) equals headcount/30 in {h_m106a_match} of {h_m106a_testable} testable rows. The two exceptions are 097 row 2 (17 animals, 18/30, partly erased) and row 13 (damaged count). Outside these tablets, MDP 17 220 matches (8 animals, 8/30) while MDP 17 151 and 17 182 are exceptions (F-022).",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.3: 'cheese amounts to exactly 1 N30C ... per goat in 7 herds out of 9'",
+    "relation": "states"
+   },
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "'M106~a ... (Dahl 2005a: 113)' (gloss only)",
+    "relation": "states-gloss"
+   }
+  ],
+  "open_literature_queries": [
+   "Q10"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "herd_rows",
+    "test": "M106a_equals_headcount_over_30",
+    "value": "match"
+   },
+   {
+    "file": "herd_rows",
+    "test": "M106a_equals_headcount_over_30",
+    "value": "mismatch"
+   }
+  ],
+  "signs": [
+   "M106~a"
+  ],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-016",
+  "title": "Plain M106 equals the herd headcount, young included",
+  "category": "herd",
+  "source_pass": 2,
+  "statement": "In MDP 17 085 and 097 the plain-M106 value equals the total number of animals in its row (adults plus young) in {h_m106_match} of {h_m106_testable} directly testable rows; the legible M106 values of 097 plus the two rows restored by this rule add up exactly to the reverse total 42 (CS-H-P008295-M106).",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q01",
+   "Q02"
+  ],
+  "evidence_ids": [
+   "CS-H-P008295-M106",
+   "RS-H-P008295-07c",
+   "RS-H-P008295-12c"
+  ],
+  "evidence_select": [
+   {
+    "file": "herd_rows",
+    "test": "M106_equals_headcount",
+    "value": "match"
+   }
+  ],
+  "signs": [
+   "M106",
+   "M362",
+   "M362~a",
+   "M367~a"
+  ],
+  "caveats": [
+   "Scope: two production accounts. MDP 26 100 reads M106 in capacity notation, so no general rule is claimed (F-023).",
+   "Role of M106 itself (what is counted) is not established; no reading is proposed."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-017",
+  "title": "Each herd row books M106 or M106~a, not both",
+  "category": "herd",
+  "source_pass": 2,
+  "statement": "Among the {rows_085_097_either} herd rows of MDP 17 085/097 where an M106 or M106~a slot is visible, {rows_085_097_both} carry both and {rows_085_097_one} carry exactly one.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q02",
+   "Q03"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "herd_rows",
+    "tablet_id": "P008283"
+   },
+   {
+    "file": "herd_rows",
+    "tablet_id": "P008295"
+   }
+  ],
+  "signs": [
+   "M106",
+   "M106~a"
+  ],
+  "caveats": [
+   "Many slots are broken, so the count of rows with both visible is a lower bound."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-018",
+  "title": "M106 and M106~a are totalled separately on the reverse",
+  "category": "herd",
+  "source_pass": 2,
+  "statement": "Reverse totals list M106 and M106~a on separate lines (MDP 17 097: 1.c1 M106 = 42 and 1.c2 M106~a broken; MDP 17 476: separate M106 and M106~a lines; MDP 17 085: M106~a total 39/30). The scribes treated them as different bookkeeping items.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q03"
+  ],
+  "evidence_ids": [
+   "P008295",
+   "P008674",
+   "P008283",
+   "CS-H-P008283-M106a"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M106",
+   "M106~a"
+  ],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-019",
+  "title": "The hatched variant M106~a is visible on the MDP 17 085 photograph",
+  "category": "herd",
+  "source_pass": 2,
+  "statement": "On the CDLI photograph of MDP 17 085, the upper rows (M106~a) show a triangle with internal hatching and the lower rows (M106) show plain triangles. Collation by a specialist is needed.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [],
+  "evidence_ids": [
+   "P008283"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M106",
+   "M106~a"
+  ],
+  "caveats": [
+   "Image evidence is not redistributed (CDLI image terms). Reference: https://cdli.earth/artifacts/8283, photograph and line art.",
+   "Photograph resolution limits the check; M387~c / M387~i and M029~a / M029~b could not be separated this way."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-020",
+  "title": "Restored count of M362~a on MDP 17 097 row 6",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "The only M362~a obverse line (6.a2) has no legible count. The reverse M362~a total is 13, and independently the row-6 M106 is 16 = 3 adults + 13 young.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q04"
+  ],
+  "evidence_ids": [
+   "RS-H-P008295-06a2",
+   "CS-H-P008295-M362a"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M362~a"
+  ],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-021",
+  "title": "Reverse M362 totals constrain unreadable herd rows",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "MDP 17 097: the reverse M362 total (89) minus the legible rows (81) leaves 8 animals for rows 9 and 14 together. MDP 17 085: the reverse total (65) minus the legible rows (50) leaves 15 for rows 2, 8 and 15, which conflicts with the M106~a-based value of 12 or 17 for row 2 unless row 15 is empty. No value for 085 row 2 is supported.",
+  "confidence": "speculative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q04"
+  ],
+  "evidence_ids": [
+   "CS-H-P008295-M362",
+   "CS-H-P008283-M362",
+   "CS-H-P008283-M106a",
+   "RS-H-P008295-14a",
+   "RS-H-P008283-02a"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M362"
+  ],
+  "caveats": [
+   "Both reverse totals are damaged; counts of 6 or more N14 are outside the strict repetition rule (F-003)."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-022",
+  "title": "Billy goats at a lower cheese rate? (MDP 17 151)",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "MDP 17 151 books 2 N30C of M106~a for each of two rows of 4 billy goats (M367): 1/60 per animal, half the nanny-goat rate. MDP 17 182 gives 45/30 for a damaged count of at least 48. These are the exceptions to the 1/30 rule.",
+  "confidence": "speculative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q08"
+  ],
+  "evidence_ids": [
+   "HR-P008349-r1",
+   "HR-P008349-r2",
+   "HR-P008380-single"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M106~a",
+   "M367"
+  ],
+  "caveats": [
+   "Two rows of one tablet; the receipt may follow another rule."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-023",
+  "title": "Do young animals count for M106~a? And M106 in MDP 26 100",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "MDP 17 085 row 12 (3 nannies + 2 male kids = 5 animals) writes 5/30 on the b-line next to M269, which suggests young count for M106~a and that the value can sit on another line. MDP 17 097 row 13 also shows 5/30 for a herd whose adult count is 3 and damaged. Separately, plain M106 in MDP 26 100 is read in capacity notation, so its rule differs there.",
+  "confidence": "speculative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q04"
+  ],
+  "evidence_ids": [
+   "HR-P008283-12",
+   "HR-P008295-13",
+   "P008788"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M106~a",
+   "M106"
+  ],
+  "caveats": [
+   "The MDP 26 100 line art could not resolve hatching."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-024",
+  "title": "The 1/30 formula does not recur on other products",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "A corpus-wide search for capacity quantities equal to 1/30 of a nearby integer count finds {rs_hits} hits among {rs_pairs} pairs; shuffling the counts gives {rs_null:.1f}. No other sign follows the M106~a formula outside the herd accounts.",
+  "confidence": "tentative",
+  "polarity": "negative",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q10"
+  ],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Search limited to counts within three lines before the quantity."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-025",
+  "title": "Production-account headcounts differ from the herd census",
+  "category": "herd",
+  "source_pass": 3,
+  "statement": "Herd names recur across the herd account MDP 17 096+325+380 (P008294), the receipt MDP 17 191 (P008389) and the production accounts 085/097, but headcounts differ: |M362+M384~a| 47 vs 6; |M362+M059| 40 vs 5. MDP 17 191 repeats row 3 of the herd account (47, 8, 6, 6, 10, 2, 1, 1). So M106 follows the production-account headcount, not the census.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q09"
+  ],
+  "evidence_ids": [
+   "P008294",
+   "P008389",
+   "P008283",
+   "P008295"
+  ],
+  "evidence_select": [],
+  "signs": [],
+  "caveats": [
+   "Interpretation (production accounts count only part of each herd) is a hypothesis, not tested."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-026",
+  "title": "Sealed dairy record in the CDLI data",
+  "category": "seals",
+  "source_pass": 2,
+  "statement": "Vanderauwera 2026 §3.7 states that dairy records (M106~a, M269~b) never occur on a sealed tablet. The CDLI ATF of MDP 17 097 (P008295) records a seal (PES0924) and contains M106~a and M269~b.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "contradicts_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.7: 'dairy records (M106~a, M269~b) ... never occur on a sealed tablet'",
+    "relation": "contradicted-by-us"
+   }
+  ],
+  "open_literature_queries": [
+   "Q06"
+  ],
+  "evidence_ids": [
+   "P008295"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M106~a"
+  ],
+  "caveats": [
+   "The CDLI catalogue field seal_id is empty for this tablet, which may be why the preprint missed it. Whether the ATF seal note is correct is for a collation to decide."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-027",
+  "title": "Ration-voucher template under three seals",
+  "category": "seals",
+  "source_pass": 2,
+  "statement": "The ration-voucher form (M157 header; M340 M054 M388 headcount; M288 grain; M388 ... |M153+M342|) recurs with grain at 0.5 capacity unit per worker in {voucher_half} of {voucher_n} computable cases.",
+  "confidence": "confirmed",
+  "polarity": "positive",
+  "open_literature_status": "replication_of_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.7 'A standard form' and §3.2 (5 N24 per person)",
+    "relation": "states"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [
+   {
+    "file": "vouchers"
+   }
+  ],
+  "signs": [
+   "M340",
+   "M288"
+  ],
+  "caveats": [],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-028",
+  "title": "M340, doubled M387~c and doubled M387~i fill the same voucher slot",
+  "category": "seals",
+  "source_pass": 2,
+  "statement": "In the voucher form the qualifier slot is filled by M340 (10 tablets), by doubled M387~c (MDP 06 223, MDP 26S 0295), or by doubled M387~i (MDP 06 365), all at the 0.5 ration; MDP 26S 0295 shares seal PES0334 with M340 tablets. The three fillers behave as alternatives of one slot (a title, office or unit designation), not as personal names.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "not_found_in_open_literature",
+  "open_literature_refs": [],
+  "open_literature_queries": [
+   "Q05"
+  ],
+  "evidence_ids": [
+   "P008022",
+   "P009180",
+   "P008147",
+   "P008195",
+   "P009190",
+   "P009211",
+   "P009220",
+   "P009237",
+   "P009238",
+   "P009286",
+   "P009309",
+   "P368499"
+  ],
+  "evidence_select": [],
+  "signs": [
+   "M340",
+   "M387~c",
+   "M387~i"
+  ],
+  "caveats": [
+   "Photographs did not allow separating M387~c from M387~i visually.",
+   "Whether the slot is a title or something else is unproven."
+  ],
+  "reproduced_by": "scripts/reproduce.sh"
+ },
+ {
+  "finding_id": "F-029",
+  "title": "Name-slot statistics do not single out M388",
+  "category": "names",
+  "source_pass": 1,
+  "statement": "After removing final object signs and leading qualifiers, 2,435 core strings remain, 93% of them hapax; strings after M388 are barely more unique than unqualified ones (86% vs 83%). Distributional evidence for M388 as a dedicated personal-name marker is weak.",
+  "confidence": "tentative",
+  "polarity": "positive",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-VANDERAUWERA2026",
+    "locator": "§3.4: designations rarely repeat; no more repeated signs than chance",
+    "relation": "consistent-with"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [
+   "M388"
+  ],
+  "caveats": [],
+  "reproduced_by": "code/pass1/analysis3.py"
+ },
+ {
+  "finding_id": "F-030",
+  "title": "Proposed variant merges M029~a / M029~b are not supported by context",
+  "category": "signs",
+  "source_pass": 1,
+  "statement": "M029~a and M029~b have context cosine 0.01 (n = 14 and 18), far below the variant-pair mean 0.47; both occur inside name-like strings on the same tablet, so the low value is probably noise. Collation is needed.",
+  "confidence": "speculative",
+  "polarity": "negative",
+  "open_literature_status": "partially_published_in_open_literature",
+  "open_literature_refs": [
+   {
+    "source_id": "SRC-BORN2023-THESIS",
+    "locator": "VAE+LM merge proposals including M029~a/b",
+    "relation": "compares-with"
+   }
+  ],
+  "open_literature_queries": [],
+  "evidence_ids": [],
+  "evidence_select": [],
+  "signs": [
+   "M029~a",
+   "M029~b"
+  ],
+  "caveats": [],
+  "reproduced_by": "code/pass1/analysis2.py"
+ }
+]

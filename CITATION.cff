@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and also cite CDLI and the open sources listed in README.md."
+title: "Proto-Elamite open annotation dataset: numeral systems, totals-as-checksums, herd accounts and sign roles (keyed to CDLI P-numbers)"
+type: dataset
+version: "0.1.0"
+date-released: "2026-12-12"
+authors:
+  - family-names: "Carrier-Bédard"
+    given-names: "Louis-Guillaume"
+    alias: "lgcarrier"
+license: CC-BY-4.0
+repository-code: "https://github.com/lgcarrier/proto-elamite-open-dataset"   # placeholder: not published yet; change when the repository exists
+abstract: >-
+  Structural annotations of the CDLI Proto-Elamite corpus (about 1,700 tablets): numeral-system labels with their
+  method, 300 arithmetic total checks, 19 value restorations, herd-account row tests, sign roles with confidence levels
+  and 30 findings, each marked with its status against the open literature. The CDLI text itself is not redistributed;
+  scripts rebuild it from CDLI. This is structural analysis, not decipherment. Analyses were produced with AI assistance
+  and are not peer reviewed.
+keywords: [Proto-Elamite, CDLI, Susa, numeral systems, accounting, undeciphered script, dataset]
+references:
+  - {type: dataset, title: "CDLI catalogue and transliteration bulk data (cdli-gh/data, commit d66b12b)", authors: [{name: "Cuneiform Digital Library Initiative"}], url: "https://github.com/cdli-gh/data"}
+  - {type: conference-paper, title: "Sign Clustering and Topic Extraction in Proto-Elamite", authors: [{family-names: Born, given-names: Logan}], year: 2019, doi: "10.18653/v1/W19-2516"}
+  - {type: article, title: "On newly proposed Proto-Elamite sign values", authors: [{family-names: Kelley, given-names: Kathryn}], year: 2022, doi: "10.2143/IA.57.0.3291506"}
+  - {type: conference-paper, title: "Disambiguating Numeral Sequences to Decipher Ancient Accounting Corpora", authors: [{family-names: Born, given-names: Logan}], year: 2023, doi: "10.18653/v1/2023.cawl-1.9"}
+  - {type: thesis, title: "Applications of Natural Language Processing to Archaeological Decipherment: A Survey of Proto-Elamite", authors: [{family-names: Born, given-names: Logan}], year: 2023, institution: {name: "Simon Fraser University"}, url: "https://summit.sfu.ca/item/37801"}
+  - {type: report, title: "Reading Proto-Elamite Accounting by Computation (preprint v1, AI-assisted, not peer reviewed)", authors: [{family-names: Vanderauwera, given-names: F.}], year: 2026, doi: "10.5281/zenodo.24322538"}

@@ -1,0 +1,13 @@
+This repository is dual-licensed by content type. SPDX identifiers and full texts are in LICENSES/.
+
+  Data and documentation (data/, curated/, docs/, *.md, llms.txt)  CC-BY-4.0   LICENSES/CC-BY-4.0.txt
+  Code (code/, scripts/)                                           MIT         LICENSES/MIT.txt
+
+Not covered by either licence, and not redistributed here:
+  - CDLI transliterations, catalogue records and images. They are fetched at build time from CDLI
+    and stay under the CDLI Terms of Use (https://cdli.earth/terms-of-use). See LICENSE-NOTES.md.
+  - The third-party papers cited in README.md. They are cited, not included.
+  - cdli-accounting-viz (MIT, Logan Born), cloned at build time; its value tables are not copied here.
+
+Copyright (c) 2026 Louis-Guillaume Carrier-Bédard (annotations, curated texts, code).
+SPDX-License-Identifier: CC-BY-4.0 AND MIT

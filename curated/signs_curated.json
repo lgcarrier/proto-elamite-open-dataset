@@ -1,0 +1,600 @@
+{
+ "M362": {
+  "role": "summed_animal",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Adult female goat; enters the herd headcount booked by M106 / M106~a in every readable herd row.",
+  "gloss": {
+   "text": "nanny goat",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    },
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "'M362 ..., typically understood as a “counted object” sign (perhaps a nanny-goat; Dahl 2005a)'"
+    }
+   ]
+  },
+  "evidence_note": "first a-line of every herd row in MDP 17 085/097 is an |M362+X| compound; see herd_rows.jsonl"
+ },
+ "M362~a": {
+  "role": "summed_animal",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Young female goat; counted in the herd headcount (MDP 17 097 row 6: 3 adults + 13 young = M106 16).",
+  "gloss": {
+   "text": "female kid",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The age of animals is written by a variant of the sign (M362~a female kid, M346~a ewe lamb, M367~a male kid, M006@g lamb)'"
+    }
+   ]
+  },
+  "evidence_note": "CDLI English translation lines read '6 female kids' on M362~a entries (see cdli_translation_evidence)"
+ },
+ "M367": {
+  "role": "summed_animal",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Billy goat; category totals balance on obverse sums.",
+  "gloss": {
+   "text": "billy goat",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    }
+   ]
+  }
+ },
+ "M367~a": {
+  "role": "summed_animal",
+  "confidence": "tentative",
+  "basis": "published gloss + our checks (one herd row)",
+  "statement": "Young male goat; counted in the headcount of MDP 17 085 row 7 (3 + 6 = 9 = M106).",
+  "gloss": {
+   "text": "male kid",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The age of animals is written by a variant of the sign (M362~a female kid, M346~a ewe lamb, M367~a male kid, M006@g lamb)'"
+    }
+   ]
+  }
+ },
+ "M346": {
+  "role": "summed_animal",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Ewe; category totals balance on obverse sums.",
+  "gloss": {
+   "text": "ewe",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    },
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M346 (“ewe”)'"
+    }
+   ]
+  }
+ },
+ "M346~a": {
+  "role": "summed_animal",
+  "confidence": "tentative",
+  "basis": "published gloss only",
+  "statement": "Young ewe; not tested separately here.",
+  "gloss": {
+   "text": "ewe lamb",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The age of animals is written by a variant of the sign (M362~a female kid, M346~a ewe lamb, M367~a male kid, M006@g lamb)'"
+    }
+   ]
+  }
+ },
+ "M006": {
+  "role": "summed_animal",
+  "confidence": "tentative",
+  "basis": "published gloss only",
+  "statement": "Ram; not tested separately here.",
+  "gloss": {
+   "text": "ram",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    }
+   ]
+  }
+ },
+ "M006@g": {
+  "role": "summed_animal",
+  "confidence": "tentative",
+  "basis": "published gloss only",
+  "statement": "Lamb; not tested separately here.",
+  "gloss": {
+   "text": "lamb",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The age of animals is written by a variant of the sign (M362~a female kid, M346~a ewe lamb, M367~a male kid, M006@g lamb)'"
+    }
+   ]
+  }
+ },
+ "M106": {
+  "role": "herd_product_counted_per_animal",
+  "confidence": "confirmed",
+  "basis": "our arithmetic (scope: MDP 17 085 / 097)",
+  "statement": "In the herd production accounts the plain-M106 value equals the herd headcount, young included: 8 of 8 directly testable rows, plus an exact reverse total (42) on MDP 17 097. Outside these two tablets the rule is untested; MDP 26 100 reads M106 in capacity notation.",
+  "gloss": {
+   "text": "listed as 'dry cheese' among the CDLI anchors without separating the hatched variant; the variant M106~a is the one glossed 'dry cheese or another animal product'",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    },
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "'At least one variant of M106 is taken to represent dry cheese or another animal product (M106~a) (Dahl 2005a: 113)'"
+    }
+   ]
+  },
+  "evidence_note": "see findings F-016, F-017, F-018"
+ },
+ "M106~a": {
+  "role": "herd_product_rate_per_animal",
+  "confidence": "confirmed",
+  "basis": "published rate + our row checks",
+  "statement": "Dry cheese or animal product booked at 1 N30C (1/30 capacity unit) per animal in capacity notation.",
+  "gloss": {
+   "text": "dry cheese / animal product; 1 N30C per goat in 7 of 9 herds",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'cheese amounts to exactly 1 N30C (1/3 of N24) per goat in 7 herds out of 9'"
+    },
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "'M106~a ... dry cheese or another animal product (Dahl 2005a: 113)'"
+    }
+   ]
+  },
+  "evidence_note": "see findings F-015, F-022"
+ },
+ "M269": {
+  "role": "flat_due",
+  "confidence": "tentative",
+  "basis": "published gloss + our counts",
+  "statement": "Ghee in the herd sequence; the b-slot is 1 jar per herd regardless of herd size in our counts (variants M269~1, M269~3, M260 fill the same slot).",
+  "gloss": {
+   "text": "ghee (clarified butter)",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    }
+   ]
+  }
+ },
+ "M260": {
+  "role": "flat_due",
+  "confidence": "tentative",
+  "basis": "our counts",
+  "statement": "Fills the M269 b-slot in several herd rows with the same flat quantity (1).",
+  "gloss": null
+ },
+ "M009": {
+  "role": "flat_due",
+  "confidence": "confirmed",
+  "basis": "published observation + our checks",
+  "statement": "Fixed due of 1 per herd whatever the herd size; outside the M106 headcount.",
+  "gloss": {
+   "text": "no reading proposed; described as one of four fixed dues in herd records",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'Fixed dues: M009 = 1 (32 times), M206 = 1 (21), M102 = 2 (24), M309 = 1 (23), whatever the size of the herd'"
+    }
+   ]
+  }
+ },
+ "M206~g": {
+  "role": "flat_due",
+  "confidence": "confirmed",
+  "basis": "published observation + our checks",
+  "statement": "Fixed due of 1 per herd.",
+  "gloss": {
+   "text": "no reading proposed; fixed due",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'M206 = 1 (21)'"
+    }
+   ]
+  }
+ },
+ "M102~e": {
+  "role": "flat_due",
+  "confidence": "confirmed",
+  "basis": "published observation + our checks",
+  "statement": "Fixed due of 2 per herd.",
+  "gloss": {
+   "text": "no reading proposed; fixed due",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'M102 = 2 (24)'"
+    }
+   ]
+  }
+ },
+ "M309~a": {
+  "role": "flat_due",
+  "confidence": "confirmed",
+  "basis": "published observation + our checks",
+  "statement": "Fixed due of 1 per herd; its reverse total balances (MDP 17 097).",
+  "gloss": {
+   "text": "no reading proposed; fixed due",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'M309 = 1 (23)'"
+    }
+   ]
+  }
+ },
+ "M288": {
+  "role": "summed_product",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Grain quantity in capacity notation; category totals and grand totals balance repeatedly.",
+  "gloss": {
+   "text": "grain container (GUR); read as 'grain ration' in ration vouchers",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M288 (a grain container)'"
+    },
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.2: 'We read M288 as \"grain ration\"'"
+    }
+   ]
+  }
+ },
+ "M288~i": {
+  "role": "summed_product",
+  "confidence": "tentative",
+  "basis": "our checks (variant of M288)",
+  "statement": "Balances as a totalled category on one tablet.",
+  "gloss": null
+ },
+ "M297": {
+  "role": "summed_product",
+  "confidence": "tentative",
+  "basis": "published gloss + our checks",
+  "statement": "Bread-type product in capacity notation; full-sum balances twice but category totals failed four times.",
+  "gloss": {
+   "text": "bread",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M297 (“bread”)'"
+    }
+   ]
+  }
+ },
+ "M297~b": {
+  "role": "summed_product",
+  "confidence": "tentative",
+  "basis": "published gloss (of M297) + our checks",
+  "statement": "Variant of M297; balances once as a category and twice in full sums.",
+  "gloss": {
+   "text": "bread (M297)",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M297 (“bread”)'"
+    }
+   ]
+  }
+ },
+ "M388": {
+  "role": "summed_person_or_worker",
+  "confidence": "tentative",
+  "basis": "published gloss + our checks",
+  "statement": "Person sign; contributes to two full-sum totals but is excluded from one unique partial sum.",
+  "gloss": {
+   "text": "person/man",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M388 (“person/man”)'"
+    }
+   ]
+  }
+ },
+ "M124": {
+  "role": "summed_person_or_worker",
+  "confidence": "confirmed",
+  "basis": "published gloss + our checks",
+  "statement": "Person/worker category; two category totals balance.",
+  "gloss": {
+   "text": "person/worker category paralleling M388 ('overseer')",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M124 (a person/worker category paralleling M388)'"
+    }
+   ]
+  }
+ },
+ "M054": {
+  "role": "summed_person_or_worker",
+  "confidence": "tentative",
+  "basis": "published gloss only",
+  "statement": "Yoke sign marking a person/worker category (receives 5 ration units per person per Vanderauwera 2026); not tested separately here.",
+  "gloss": {
+   "text": "yoke, usually indicating a person/worker category or animal",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§4.2: 'M054 (a yoke ...)'"
+    },
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.2: M054 receives 5"
+    }
+   ]
+  }
+ },
+ "M376": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "published observation + our checks",
+  "statement": "Divisible commodity counted in halves, read in the sexagesimal system; one category total balances (MDP 06 393), two fail.",
+  "gloss": {
+   "text": "no secure reading; counted in halves; sexagesimal system",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.5: 'M376 is counted in halves ... a divisible commodity, not a person'"
+    },
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "App. C.2 (P008173:13 equals the sum of the M376 obverse entries read sexagesimally)"
+    }
+   ]
+  }
+ },
+ "M056~f": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "published observation + one full-sum balance",
+  "statement": "Receives 4 ration units per person (Vanderauwera 2026); one full-sum total balances here.",
+  "gloss": {
+   "text": "depiction of a plow; 4-ration category, unidentified",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§5 (LDA topic model discussion): 'M056~f is a depiction of a plow'"
+    },
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.2: 'M056~f category ... remains unidentified (73 tablets)'"
+    }
+   ]
+  }
+ },
+ "M072": {
+  "role": "person_marker",
+  "confidence": "tentative",
+  "basis": "published gloss only",
+  "statement": "Woman (per Dahl, via Vanderauwera 2026); one of our category checks involving it failed.",
+  "gloss": {
+   "text": "woman",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.2: 'M072 (\"woman\" according to Dahl)'"
+    }
+   ]
+  }
+ },
+ "M157": {
+  "role": "header",
+  "confidence": "confirmed",
+  "basis": "published gloss + CDLI '# header' annotations",
+  "statement": "Most frequent header sign.",
+  "gloss": {
+   "text": "header",
+   "sources": [
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "§3.3: 'The CDLI translations fix seven anchors: M346 ewe, M362 nanny goat, M367 billy goat, M006 ram, M106 dry cheese, M269 ghee, M157 header'"
+    },
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "§1/§3: description of 'header' entries"
+    }
+   ]
+  }
+ },
+ "M354": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "published observation + our checks",
+  "statement": "Counted sign that receives no grain (Vanderauwera 2026); balances once, fails once here.",
+  "gloss": {
+   "text": "speculative grain capacity sign (Born 2023); counted sign receiving no grain (Vanderauwera 2026)",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "'the speculative grain capacity sign M354'"
+    },
+    {
+     "source_id": "SRC-VANDERAUWERA2026",
+     "locator": "abstract: 'counted signs that receive no grain (M263, M354)'"
+    }
+   ]
+  }
+ },
+ "M340": {
+  "role": "qualifier_slot",
+  "confidence": "tentative",
+  "basis": "our template analysis",
+  "statement": "Fills the qualifier slot of the ration-voucher form 'M157 / M340 M054 M388 headcount / M288 grain'; alternates with doubled M387~c and doubled M387~i (finding F-028).",
+  "gloss": null
+ },
+ "M387~c": {
+  "role": "qualifier_slot",
+  "confidence": "speculative",
+  "basis": "our template analysis",
+  "statement": "Doubled (M387~c M387~c) it fills the same voucher slot as M340.",
+  "gloss": null
+ },
+ "M387~i": {
+  "role": "qualifier_slot",
+  "confidence": "speculative",
+  "basis": "our template analysis",
+  "statement": "Doubled (M387~i M387~i) it fills the same voucher slot as M340 (one tablet).",
+  "gloss": null
+ },
+ "M032": {
+  "role": "unclassified",
+  "confidence": null,
+  "basis": "conflict between our single balance and a published usage",
+  "statement": "Balances once as a totalled category, but the open literature reads M032 as part of personal-name strings, so the balance may be coincidence (about 3% chance per test) or the sign may have several uses. No role is assigned.",
+  "gloss": {
+   "text": "component of personal-name strings (not a reading)",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "owner-sign discussion: \"M305~j M388 M032 M066~a\" analysed by Kelley 2018 as household > Personenkeil > personal name (M032 M066~a)"
+    }
+   ]
+  },
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M391": {
+  "role": "summed_other_item",
+  "confidence": "tentative",
+  "basis": "published gloss (possible) + our checks",
+  "statement": "Behaves as a counted/totalled category on one gap-free tablet, which fits a measured or counted item such as a field area (published as \"possibly field\").",
+  "gloss": {
+   "text": "possibly \"field\" (hedged in the source)",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2019",
+     "locator": "topic-model discussion: \"its third most representative sign (M391, possibly meaning 'field')\""
+    },
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "same passage in the topic-model chapter: \"(M391, possibly meaning 'field')\""
+    }
+   ]
+  },
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M075~o": {
+  "role": "summed_other_item",
+  "confidence": "tentative",
+  "basis": "published sign-form note + our checks",
+  "statement": "Behaves as a counted/totalled category on one gap-free tablet. The sign form is described as a variation on a sprouting plant; no reading is claimed.",
+  "gloss": {
+   "text": "pictograph described as a variation on a sprouting plant (sign-form note, no reading)",
+   "sources": [
+    {
+     "source_id": "SRC-BORN2023-THESIS",
+     "locator": "sign-merger discussion: \"M075~h, M075~g ... and M075~o variations on a sprouting plant\""
+    }
+   ]
+  },
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M268~b": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M207~d": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M292~f": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M102~d": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M246~m": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M102~a": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M243~ee": {
+  "role": "summed_unglossed_category",
+  "confidence": "tentative",
+  "basis": "our checks only (one balanced category total on one tablet)",
+  "statement": "Behaves as a counted/totalled category: its obverse entries sum to the reverse total on a gap-free obverse. No published gloss found in the open sources checked.",
+  "gloss": null,
+  "evidence_note": "single tablet; chance rate for such a balance is about 3% (stats.json: cb_null)"
+ },
+ "M001": {
+  "role": "outside_sum_candidate",
+  "confidence": "speculative",
+  "basis": "our checks only (excluded once from a unique partial sum)",
+  "statement": "Entries ending in this sign were left out of the only balancing subset on one tablet; one observation.",
+  "gloss": null
+ },
+ "M066~a": {
+  "role": "outside_sum_candidate",
+  "confidence": "speculative",
+  "basis": "our checks only (excluded once from a unique partial sum)",
+  "statement": "Entries ending in this sign were left out of the only balancing subset on one tablet; one observation.",
+  "gloss": null
+ },
+ "M193~ca": {
+  "role": "outside_sum_candidate",
+  "confidence": "speculative",
+  "basis": "our checks only (excluded once from a unique partial sum)",
+  "statement": "Entries ending in this sign were left out of the only balancing subset on one tablet; one observation.",
+  "gloss": null
+ }
+}

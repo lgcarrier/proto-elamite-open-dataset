@@ -1,0 +1,23 @@
+# Proto-Elamite open annotation dataset
+> Structural annotations (numeral systems, arithmetic total checks, restorations, herd-account tests, sign roles, findings) of the CDLI Proto-Elamite corpus, keyed to CDLI P-numbers. Structural analysis only, not decipherment. AI-assisted, not peer reviewed. Open sources only.
+
+Key facts
+- 1,729 tablets (1,571 with text), 11,476 entries, 300 total tests, 19 restorations, 30 findings, 44 signs with curated roles.
+- Findings carry confidence (confirmed / tentative / speculative) and an open-literature status. Say "not found in open literature", never "new".
+- CDLI text is NOT included (no open licence on the bulk dump). `scripts/reproduce.sh` downloads it and rebuilds everything.
+- Licences: data CC-BY-4.0, code MIT. CDLI material stays under the CDLI Terms of Use.
+
+Read in this order
+- README.md: purpose, how to use and contest, limitations, citations
+- schema.md: every field and vocabulary
+- data/findings.jsonl: claims, with evidence_ids
+- data/checksums.jsonl: arithmetic behind total tests (member values per numeral system)
+- data/signs.jsonl, data/corpus.jsonl, data/tablets.jsonl, data/herd_rows.jsonl, data/restorations.jsonl
+- data/graph.json, data/edges.csv: sign - role - evidence - tablet - finding - source
+- ERRATA.md, LICENSE-NOTES.md, docs/open_literature_search_log.tsv
+
+Rules for agents
+- Quote confidence with every claim. `ambiguous` numeral entries have no system; do not guess one.
+- Verify any finding by re-adding the stored member values; contest it by changing curated/*.json or the value tables in code/ and re-running scripts/reproduce.sh.
+- Known limitation: N14/N23 value ambiguity (F-003). Entries with n14_ge6 may be decimal instead of capacity.
+- Do not infer sign readings from these roles; roles are descriptive (counted animal, product, person, flat due, header...).
