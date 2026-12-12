@@ -2,7 +2,7 @@
 
 Structured, machine-readable annotations of the CDLI Proto-Elamite corpus (1,729 catalogue records, 1,571 with text, 11,476 line entries), keyed to CDLI P-numbers. It records what can be established from the accounting structure alone: which numeral system an entry uses, whether the reverse totals add up, which signs are counted and summed, how the herd accounts of Susa are booked. It is **structural analysis, not decipherment**. Nothing here claims a reading of any sign.
 
-Status: version 0.1.0, generated 2026-12-12, published at https://github.com/lgcarrier/proto-elamite-open-dataset. The analyses were produced with AI assistance, are not peer reviewed, and use only open, publicly accessible data and literature.
+Status: version 0.1.0, generated 2026-12-12, published at https://github.com/lgcarrier/proto-elamite-open-dataset (mirrored at https://huggingface.co/datasets/lgcarrier/proto-elamite-open-dataset). The analyses were produced with AI assistance, are not peer reviewed, and use only open, publicly accessible data and literature.
 
 ## What is in it
 
