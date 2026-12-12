@@ -1390,3 +1390,70 @@ finding:F-028,ABOUT_SIGN,sign:M387~i,
 finding:F-029,ABOUT_SIGN,sign:M388,
 finding:F-029,COMPARED_WITH,SRC-VANDERAUWERA2026,§3.4: designations rarely repeat; no more repeated signs than chance
 finding:F-030,COMPARED_WITH,SRC-BORN2023-THESIS,VAE+LM merge proposals including M029~a/b
+finding:F-031,ABOUT_SIGN,sign:M288,
+finding:F-031,ABOUT_SIGN,sign:M346,
+finding:F-031,ABOUT_SIGN,sign:M367,
+finding:F-031,ABOUT_SIGN,sign:M124,
+finding:F-031,ABOUT_SIGN,sign:M376,
+finding:F-031,ABOUT_SIGN,sign:M009,
+finding:F-031,ABOUT_SIGN,sign:M354,
+finding:F-031,COMPARED_WITH,SRC-BORN2023-THESIS,Appendix C: checksum verification of totals
+finding:F-031,COMPARED_WITH,SRC-VANDERAUWERA2026,§3.1: 54 of 543 tablets balance
+finding:F-032,ABOUT_TABLET,tablet:P008169,
+finding:F-032,ABOUT_TABLET,tablet:P008216,
+finding:F-032,ABOUT_TABLET,tablet:P008229,
+finding:F-032,ABOUT_TABLET,tablet:P008784,
+finding:F-032,ABOUT_TABLET,tablet:P009219,
+finding:F-032,ABOUT_TABLET,tablet:P008864,
+finding:F-032,ABOUT_TABLET,tablet:P009125,
+finding:F-032,ABOUT_TABLET,tablet:P009028,
+finding:F-032,ABOUT_TABLET,tablet:P009296,
+finding:F-032,ABOUT_TABLET,tablet:P008420,
+finding:F-032,ABOUT_TABLET,tablet:P008922,
+finding:F-032,ABOUT_TABLET,tablet:P009442,
+finding:F-032,ABOUT_TABLET,tablet:P009375,
+finding:F-032,ABOUT_TABLET,tablet:P009107,
+finding:F-032,ABOUT_TABLET,tablet:P009031,
+finding:F-032,ABOUT_TABLET,tablet:P008767,
+finding:F-032,ABOUT_TABLET,tablet:P009350,
+finding:F-032,ABOUT_TABLET,tablet:P009092,
+finding:F-032,ABOUT_SIGN,sign:M288,
+finding:F-032,ABOUT_SIGN,sign:M346,
+finding:F-032,ABOUT_SIGN,sign:M297,
+finding:F-032,ABOUT_SIGN,sign:M009,
+finding:F-032,ABOUT_SIGN,sign:M354,
+finding:F-032,ABOUT_SIGN,sign:M376,
+finding:F-032,ABOUT_SIGN,sign:M388,
+finding:F-032,ABOUT_SIGN,sign:M122,
+finding:F-032,ABOUT_SIGN,sign:M318~h,
+finding:F-032,COMPARED_WITH,SRC-VANDERAUWERA2026,§3.1 balanced totals; §3.4 final signs close a designation
+finding:F-032,COMPARED_WITH,SRC-BORN2023-THESIS,Appendix C
+finding:F-033,ABOUT_TABLET,tablet:P009028,
+finding:F-033,ABOUT_SIGN,sign:M297,
+finding:F-033,COMPARED_WITH,SRC-BORN2023-THESIS,M297 'possibly bread or beer'
+finding:F-033,COMPARED_WITH,SRC-BORN2019,M297 bread
+finding:F-034,ABOUT_TABLET,tablet:P008043,
+finding:F-034,ABOUT_TABLET,tablet:P008105,
+finding:F-034,ABOUT_TABLET,tablet:P008318,
+finding:F-034,ABOUT_TABLET,tablet:P008429,
+finding:F-034,ABOUT_TABLET,tablet:P008906,
+finding:F-034,ABOUT_TABLET,tablet:P008985,
+finding:F-034,ABOUT_SIGN,sign:M054,
+finding:F-034,ABOUT_SIGN,sign:M388,
+finding:F-034,ABOUT_SIGN,sign:M072,
+finding:F-034,ABOUT_SIGN,sign:M218,
+finding:F-034,ABOUT_SIGN,sign:M124,
+finding:F-034,COMPARED_WITH,SRC-VANDERAUWERA2026,"§3.2 ration levels of M388, M054, M056~f; §3.4 M370 qualifier"
+finding:F-035,ABOUT_SIGN,sign:M376,
+finding:F-035,ABOUT_SIGN,sign:M320,
+finding:F-035,COMPARED_WITH,SRC-VANDERAUWERA2026,§3.5 M376 counted in halves; Table 2 accounts in halves (textile? hypothesis)
+finding:F-036,ABOUT_SIGN,sign:M219,
+finding:F-036,ABOUT_SIGN,sign:M297~b,
+finding:F-036,ABOUT_SIGN,sign:M036,
+finding:F-036,COMPARED_WITH,SRC-BORN2023-THESIS,M002 equated with Linear Elamite na (Kelley et al.)
+finding:F-036,COMPARED_WITH,SRC-VANDERAUWERA2026,Table 1 M036 container
+finding:F-037,ABOUT_SIGN,sign:M348,
+finding:F-037,ABOUT_SIGN,sign:M391,
+finding:F-037,ABOUT_SIGN,sign:M387,
+finding:F-037,COMPARED_WITH,SRC-VANDERAUWERA2026,Table 2 genre classification
+finding:F-038,COMPARED_WITH,SRC-BORN2023-THESIS,Appendix C

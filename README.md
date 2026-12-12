@@ -25,6 +25,10 @@ Status: version 0.1.0, generated 2026-12-12, published at https://github.com/lgc
 | `curated/` | | hand-written inputs: sources, 44 sign roles with locators, finding templates |
 | `code/`, `scripts/` | | analysis code (MIT), fetch, build, validate and reproduce scripts |
 
+### Pass 4 additions (local, not yet published)
+- data/pass4/: sign_roles_pass4.tsv (48 signs, roles from reverse totals with null controls), totals_tests.jsonl (864 tests; ids and numbers only, no transliteration strings), tests_summary.json, domain_clusters.json.
+- Findings F-031 to F-038 in findings.jsonl. Code in code/pass4/ (needs a work dir from scripts/reproduce.sh; set P4WORK).
+
 ## Licence of the data (short version)
 
 CDLI's bulk dump has no licence file; its Terms of Use allow free re-use of text "according to common and fair academic practice" with attribution, and restrict images to non-commercial use. That is not CC0 or CC-BY, so **the transliterations are not redistributed**. Annotations are CC-BY-4.0, code is MIT. Run `scripts/reproduce.sh` to download the CDLI text and rebuild everything. Details and quotes: `LICENSE-NOTES.md`.

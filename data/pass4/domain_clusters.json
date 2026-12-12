@@ -1,0 +1,424 @@
+[
+ {
+  "cluster": 0,
+  "n": 56,
+  "top_features": [
+   "m297",
+   "nc_cap",
+   "nc_x",
+   "nc_count",
+   "m036",
+   "m263",
+   "_m036_1_n14__",
+   "m263_b",
+   "m288",
+   "m218"
+  ],
+  "anchor_domain_counts": {
+   "bread_product": 56,
+   "personnel": 25,
+   "container_M036": 18,
+   "grain_ration": 12,
+   "herd": 7,
+   "halves_N08": 1
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008002",
+   "P008021",
+   "P008050",
+   "P008083",
+   "P008138",
+   "P008150",
+   "P008153",
+   "P008156"
+  ]
+ },
+ {
+  "cluster": 1,
+  "n": 190,
+  "top_features": [
+   "nc_count",
+   "nc_x",
+   "m009",
+   "m032",
+   "m367",
+   "m001",
+   "nc_cap",
+   "m263",
+   "m059",
+   "m263_a"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 84,
+   "herd": 50,
+   "grain_ration": 24,
+   "bread_product": 11,
+   "container_M036": 10,
+   "halves_N08": 9,
+   "halves_M376": 6
+  },
+  "frac_no_anchor": 0.284,
+  "example_tablets": [
+   "P008005",
+   "P008014",
+   "P008016",
+   "P008018",
+   "P008055",
+   "P008076",
+   "P008114",
+   "P008124"
+  ]
+ },
+ {
+  "cluster": 2,
+  "n": 112,
+  "top_features": [
+   "m288",
+   "nc_x",
+   "nc_count",
+   "nc_cap",
+   "m054",
+   "m391",
+   "m010_2",
+   "_m106_2_m288_",
+   "m218",
+   "m124"
+  ],
+  "anchor_domain_counts": {
+   "grain_ration": 112,
+   "personnel": 59,
+   "herd": 9,
+   "bread_product": 6,
+   "halves_N08": 3,
+   "halves_M376": 3,
+   "container_M036": 3
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008010",
+   "P008019",
+   "P008020",
+   "P008026",
+   "P008031",
+   "P008035",
+   "P008039",
+   "P008041"
+  ]
+ },
+ {
+  "cluster": 3,
+  "n": 36,
+  "top_features": [
+   "m072",
+   "nc_count",
+   "m054",
+   "nc_x",
+   "m373",
+   "m317",
+   "m003_b",
+   "m046",
+   "m124",
+   "m370"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 36,
+   "grain_ration": 10,
+   "herd": 9,
+   "halves_M376": 9,
+   "bread_product": 8
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008040",
+   "P008043",
+   "P008104",
+   "P008105",
+   "P008170",
+   "P008193",
+   "P008310",
+   "P008382"
+  ]
+ },
+ {
+  "cluster": 4,
+  "n": 43,
+  "top_features": [
+   "m376",
+   "half",
+   "nc_count",
+   "nc_x",
+   "m032",
+   "m149_a",
+   "m203_a",
+   "m005",
+   "m321",
+   "m376_b"
+  ],
+  "anchor_domain_counts": {
+   "halves_M376": 43,
+   "halves_N08": 22,
+   "personnel": 14,
+   "herd": 6,
+   "grain_ration": 5,
+   "bread_product": 1
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008001",
+   "P008008",
+   "P008013",
+   "P008015",
+   "P008051",
+   "P008069",
+   "P008084",
+   "P008099"
+  ]
+ },
+ {
+  "cluster": 5,
+  "n": 87,
+  "top_features": [
+   "m218",
+   "nc_x",
+   "nc_count",
+   "m371",
+   "m066",
+   "m096",
+   "nc_cap",
+   "m388",
+   "m372",
+   "m057"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 61,
+   "grain_ration": 17,
+   "herd": 15,
+   "bread_product": 13,
+   "container_M036": 1,
+   "halves_M376": 1
+  },
+  "frac_no_anchor": 0.161,
+  "example_tablets": [
+   "P008049",
+   "P008053",
+   "P008064",
+   "P008065",
+   "P008067",
+   "P008070",
+   "P008078",
+   "P008082"
+  ]
+ },
+ {
+  "cluster": 6,
+  "n": 57,
+  "top_features": [
+   "m346",
+   "nc_count",
+   "nc_x",
+   "m006",
+   "m362",
+   "m367",
+   "m348",
+   "nc_cap",
+   "m001",
+   "m057_a"
+  ],
+  "anchor_domain_counts": {
+   "herd": 57,
+   "personnel": 25,
+   "halves_M376": 6,
+   "grain_ration": 6,
+   "container_M036": 1,
+   "halves_N08": 1,
+   "bread_product": 1
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008004",
+   "P008007",
+   "P008012",
+   "P008024",
+   "P008048",
+   "P008061",
+   "P008106",
+   "P008117"
+  ]
+ },
+ {
+  "cluster": 7,
+  "n": 113,
+  "top_features": [
+   "nc_x",
+   "nc_count",
+   "m367",
+   "m348",
+   "m391",
+   "nc_cap",
+   "m387",
+   "m096",
+   "m054_i",
+   "m056_f"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 20,
+   "grain_ration": 12,
+   "herd": 12,
+   "bread_product": 6,
+   "container_M036": 2,
+   "halves_N08": 2,
+   "halves_M376": 2
+  },
+  "frac_no_anchor": 0.593,
+  "example_tablets": [
+   "P008054",
+   "P008059",
+   "P008063",
+   "P008066",
+   "P008068",
+   "P008073",
+   "P008089",
+   "P008093"
+  ]
+ },
+ {
+  "cluster": 8,
+  "n": 36,
+  "top_features": [
+   "m354",
+   "nc_count",
+   "nc_cap",
+   "nc_x",
+   "m054",
+   "m269_b",
+   "_m036_1_n30d__",
+   "m001",
+   "m297_b",
+   "m265_f"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 16,
+   "bread_product": 12,
+   "herd": 8,
+   "container_M036": 7,
+   "grain_ration": 6
+  },
+  "frac_no_anchor": 0.25,
+  "example_tablets": [
+   "P008003",
+   "P008168",
+   "P008259",
+   "P008267",
+   "P008347",
+   "P008486",
+   "P008536",
+   "P008546"
+  ]
+ },
+ {
+  "cluster": 9,
+  "n": 39,
+  "top_features": [
+   "_m036_1_n30d__",
+   "nc_count",
+   "nc_x",
+   "nc_cap",
+   "m297",
+   "m297_b",
+   "m260_1",
+   "m264_a",
+   "m263",
+   "m036"
+  ],
+  "anchor_domain_counts": {
+   "container_M036": 39,
+   "personnel": 18,
+   "bread_product": 16,
+   "grain_ration": 3,
+   "herd": 1
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008137",
+   "P008157",
+   "P008163",
+   "P008165",
+   "P008174",
+   "P008183",
+   "P008275",
+   "P008308"
+  ]
+ },
+ {
+  "cluster": 10,
+  "n": 157,
+  "top_features": [
+   "nc_cap",
+   "nc_x",
+   "nc_count",
+   "m036",
+   "m297_b",
+   "m288",
+   "m002",
+   "m010_2",
+   "m243_j",
+   "m219"
+  ],
+  "anchor_domain_counts": {
+   "container_M036": 49,
+   "personnel": 44,
+   "grain_ration": 43,
+   "bread_product": 40,
+   "herd": 23,
+   "halves_M376": 3
+  },
+  "frac_no_anchor": 0.229,
+  "example_tablets": [
+   "P008011",
+   "P008037",
+   "P008046",
+   "P008060",
+   "P008075",
+   "P008081",
+   "P008092",
+   "P008094"
+  ]
+ },
+ {
+  "cluster": 11,
+  "n": 25,
+  "top_features": [
+   "m388",
+   "nc_count",
+   "nc_x",
+   "m288",
+   "nc_cap",
+   "m124",
+   "m054",
+   "_m305_x_",
+   "m263_b1",
+   "m376"
+  ],
+  "anchor_domain_counts": {
+   "personnel": 25,
+   "grain_ration": 11,
+   "herd": 3,
+   "halves_M376": 2,
+   "bread_product": 1,
+   "container_M036": 1,
+   "halves_N08": 1
+  },
+  "frac_no_anchor": 0.0,
+  "example_tablets": [
+   "P008022",
+   "P008023",
+   "P008179",
+   "P008207",
+   "P008243",
+   "P008265",
+   "P008318",
+   "P008371"
+  ]
+ }
+]

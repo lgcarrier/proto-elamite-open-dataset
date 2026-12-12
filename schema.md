@@ -72,7 +72,7 @@ Common: `checksum_id`, `kind` (`category_total`, `grand_total`, `herd_total`), `
 
 One row per herd row of the herd production accounts (MDP 17 085, 097, 151, 182, 220; the 476 account is only used for the reverse totals, F-018): `animals` (entry id, animal sign, count, `count_damaged`), `headcount_total`, `adult_female_count`, `M106_entry_id`, `M106_value`, `M106a_entry_id`, `M106a_value_C`, `M106a_value_x30`, `tests` (`M106_equals_headcount`, `M106a_equals_headcount_over_30`, `M106a_equals_adult_females_over_30`: `match`, `mismatch`, `untestable`), `any_damage`, `note`.
 
-## findings.jsonl (30 rows)
+## findings.jsonl (38 rows)
 
 `finding_id`, `title`, `category`, `source_pass`, `statement` (all numbers are computed from the data at build time), `confidence`, `polarity`, `open_literature_status`, `open_literature_refs` (`source_id`, `locator`, `relation`), `open_literature_queries` (ids in `docs/open_literature_search_log.tsv`), `evidence_ids` (any of: checksum, restoration, herd row, tablet, entry ids), `signs`, `caveats`, `reproduced_by`.
 
@@ -87,3 +87,7 @@ Open sources only: `source_id`, `short`, `citation`, `url`, `doi`, `license_or_t
 ## stats.json
 
 Counts and summary numbers used by findings (`derived_numbers_for_findings`), the pinned CDLI commit and the fetch record.
+
+## data/pass4/
+- totals_tests.jsonl: one row per reverse-total test. Fields: t (tablet), desig, kind (last, contains, base, last_noM370, exact, system), sign (reverse final sign or <untagged>), rev_index, members (entry indices), n_members, n_obverse_numeric, covers_all, n_broken, gapfree, result, passing_systems, sums ({system: [member_sum, total]}), valid, testable, p_null_shuffled_total, p_null_random_members.
+- sign_roles_pass4.tsv: sign, proposed_role, domain, cap_frac, half_frac, test counts, p-values, evidence_tablets (P-numbers), confidence, literature_status, literature_ref, already_curated.
